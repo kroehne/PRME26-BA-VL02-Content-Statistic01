@@ -1,0 +1,42 @@
+{
+  "id": "mein-thema",
+  "titel": "Titel der Aufgabe",
+  "frage": "Aufgabentext hier. LaTeX-Formeln mit $...$ moeglich.",
+  "regeln": "1. Bewerte den INHALT, nicht die sprachliche Qualitaet.\n2. Wenn eine Antwort Elemente aus mehreren Kategorien enthaelt, waehle die Kategorie, die dem STAERKSTEN Argument entspricht.\n3. Setze die Konfidenz niedrig (< 0.6), wenn die Antwort schwer einzuordnen ist.\n4. Die Begruendung soll konkret auf den Text der Antwort Bezug nehmen.",
+  "rubriken": [
+    {
+      "id": "korrekt",
+      "label": "Korrekt",
+      "farbe": "#2E7D32",
+      "beschreibung": "Beschreibung, wann eine Antwort als korrekt gilt.",
+      "beispiel": "Beispielantwort, die in diese Kategorie faellt."
+    },
+    {
+      "id": "teilweise",
+      "label": "Teilweise korrekt",
+      "farbe": "#F9A825",
+      "beschreibung": "Beschreibung, wann eine Antwort als teilweise korrekt gilt.",
+      "beispiel": "Beispielantwort fuer diese Kategorie."
+    },
+    {
+      "id": "fehlkonzept",
+      "label": "Fehlkonzept",
+      "farbe": "#E65100",
+      "beschreibung": "Beschreibung eines typischen Fehlkonzepts.",
+      "beispiel": "Beispielantwort mit diesem Fehlkonzept."
+    },
+    {
+      "id": "unzureichend",
+      "label": "Unzureichend",
+      "farbe": "#6A1B9A",
+      "beschreibung": "Antwort ist tautologisch, falsch oder zu unspezifisch.",
+      "beispiel": "Beispielantwort fuer diese Kategorie."
+    }
+  ],
+  "goldstandard": [
+    {
+      "text": "Beispielantwort fuer Validierung",
+      "label": "korrekt"
+    }
+  ]
+}

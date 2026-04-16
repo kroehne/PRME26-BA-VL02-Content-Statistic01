@@ -1,0 +1,77 @@
+{
+  "id": "varianz-quadrierung",
+  "titel": "Warum quadriert man in der Varianzformel?",
+  "frage": "In der Formel fuer die Varianz $s^2 = \\frac{1}{n-1} \\sum_{i=1}^{n} (x_i - \\bar{x})^2$ werden die Abweichungen der einzelnen Werte vom Mittelwert quadriert. Warum quadriert man die Abweichungen $(x_i - \\bar{x})$? Warum verwendet man nicht einfach die Abweichungen selbst (ohne Quadrierung)?",
+  "regeln": "1. Bewerte den INHALT, nicht die sprachliche Qualitaet.\n2. Wenn eine Antwort Elemente aus mehreren Kategorien enthaelt, waehle die Kategorie, die dem STAERKSTEN Argument entspricht.\n3. Setze die Konfidenz niedrig (< 0.6), wenn die Antwort schwer einzuordnen ist.\n4. Die Begruendung soll konkret auf den Text der Antwort Bezug nehmen.",
+  "rubriken": [
+    {
+      "id": "vollstaendig",
+      "label": "Vollstaendig",
+      "farbe": "#2E7D32",
+      "beschreibung": "Die Antwort nennt die Nullsummen-Eigenschaft als zentrales Problem: Die Summe der (nicht-quadrierten) Abweichungen vom arithmetischen Mittel ist immer null, weil sich positive und negative Abweichungen exakt aufheben. Deshalb muss man die Vorzeichen eliminieren.",
+      "beispiel": "Die Abweichungen vom Mittelwert summieren sich immer zu null auf. Durch das Quadrieren sind alle Werte positiv und die Summe ergibt einen sinnvollen Wert."
+    },
+    {
+      "id": "teilweise",
+      "label": "Teilweise korrekt",
+      "farbe": "#F9A825",
+      "beschreibung": "Die Antwort erkennt das Vorzeichenproblem und erwaehnt, dass sich Abweichungen aufheben oder gegenseitig ausloeschen. Es fehlt aber die klare Aussage, dass die Summe EXAKT null ergibt, oder die Erklaerung bleibt vage und unvollstaendig.",
+      "beispiel": "Die negativen und positiven Abweichungen wuerden sich gegenseitig rauskuerzen, deshalb muss man quadrieren."
+    },
+    {
+      "id": "fehlkonzept_gewichtung",
+      "label": "Fehlkonzept: Gewichtung",
+      "farbe": "#E65100",
+      "beschreibung": "Die Antwort argumentiert primaer damit, dass durch das Quadrieren groessere Abweichungen staerker gewichtet werden oder Ausreisser mehr Einfluss bekommen. Das ist ein realer Nebeneffekt, aber NICHT der Grund fuer das Quadrieren. Die Nullsummen-Eigenschaft wird nicht erwaehnt.",
+      "beispiel": "Durch das Quadrieren werden grosse Abweichungen ueberproportional stark beruecksichtigt."
+    },
+    {
+      "id": "fehlkonzept_oberflaechlich",
+      "label": "Fehlkonzept: Oberflaechlich",
+      "farbe": "#C62828",
+      "beschreibung": "Die Antwort sagt nur, man quadriere, um negative Werte zu vermeiden oder um positive Zahlen zu erhalten. Es wird NICHT erklaert, WARUM negative Abweichungen ein Problem sind (naemlich weil sie sich mit den positiven zu null aufheben).",
+      "beispiel": "Man quadriert, damit keine negativen Zahlen rauskommen."
+    },
+    {
+      "id": "unzureichend",
+      "label": "Unzureichend",
+      "farbe": "#6A1B9A",
+      "beschreibung": "Die Antwort ist tautologisch ('weil es die Formel so vorsieht'), rein formelreproduzierend, inhaltlich falsch, oder zu unspezifisch, um einem der anderen Muster zugeordnet zu werden.",
+      "beispiel": "Das Quadrieren gehoert einfach zur Formel der Varianz dazu."
+    }
+  ],
+  "goldstandard": [
+    {
+      "text": "Wenn man die Abweichungen vom Mittelwert einfach aufsummiert, kommt immer Null raus, weil sich die positiven und negativen Abweichungen gegenseitig aufheben. Durch das Quadrieren sind alle Werte positiv und die Summe ergibt einen sinnvollen Wert groesser Null.",
+      "label": "vollstaendig"
+    },
+    {
+      "text": "Die Summe der Abweichungen vom Mittelwert ist per Definition null. Man koennte die Betraege nehmen, aber das Quadrieren hat mathematische Vorteile, z.B. ist die Varianz differenzierbar und laesst sich in Komponenten zerlegen.",
+      "label": "vollstaendig"
+    },
+    {
+      "text": "Die negativen und positiven Abweichungen wuerden sich gegenseitig rauskuerzen, deshalb muss man quadrieren.",
+      "label": "teilweise"
+    },
+    {
+      "text": "Irgendwie heben sich die Abweichungen auf und dann haette man als Ergebnis nichts Brauchbares.",
+      "label": "teilweise"
+    },
+    {
+      "text": "Durch das Quadrieren werden grosse Abweichungen ueberproportional stark beruecksichtigt. Ein Wert, der 10 Einheiten vom Mittelwert entfernt ist, zaehlt quasi 100-mal so stark wie einer mit Abweichung 1.",
+      "label": "fehlkonzept_gewichtung"
+    },
+    {
+      "text": "Man quadriert, damit keine negativen Zahlen rauskommen.",
+      "label": "fehlkonzept_oberflaechlich"
+    },
+    {
+      "text": "Das Quadrieren gehoert einfach zur Formel der Varianz dazu, so ist die Varianz definiert.",
+      "label": "unzureichend"
+    },
+    {
+      "text": "Durch das Quadrieren wird die Varianz kleiner und uebersichtlicher.",
+      "label": "unzureichend"
+    }
+  ]
+}

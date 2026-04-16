@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "titel": "PRME26 BA VL02 – Statistik I",
+  "beschreibung": "Aufgabenkatalog fuer die automatisierte Klassifikation von Studierendenantworten zu Grundkonzepten der Statistik.",
+  "modell": "gemma4:e4b",
+  "aufgaben": [
+    {
+      "id": "varianz-quadrierung",
+      "titel": "Warum quadriert man in der Varianzformel?",
+      "datei": "aufgaben/varianz-quadrierung.json",
+      "autor": "Ulf Kroehne",
+      "tags": ["Deskriptivstatistik", "Varianz", "Streuungsmasse"],
+      "schwierigkeit": "mittel",
+      "erstellt": "2026-04-16"
+    }
+  ]
+}
